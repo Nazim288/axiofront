@@ -102,7 +102,7 @@ const Header: React.FC = () => {
     { id: "about", text: "Об опросе" },
     { id: "faq", text: "Часто задаваемые вопросы" },
     { id: "company", text: "О компании" },
-    { id: "news", text: "Новости" },
+    { id: "news", text: "Видеоматериалы" },
     { id: "contacts", text: "Контакты" },
     { id: "tariffs", text: "Тарифы" },
     { id: "reviews", text: "Отзывы" },

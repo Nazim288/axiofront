@@ -47,7 +47,7 @@ const NewsBlock = ({ id }: { id: string }) => {
   return (
     <div id={id} className="flex flex-col gap-6 mt-16 lg:mt-20">
       <ScrollReveal variant="fade-up">
-        <p className="text-3xl font-semibold">Новости</p>
+        <p className="text-3xl font-semibold">Видеоматериалы</p>
       </ScrollReveal>
 
       <ScrollReveal variant="scale-up" delay={0.08}>

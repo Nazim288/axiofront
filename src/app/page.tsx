@@ -52,9 +52,10 @@ function HomePageContent() {
       <CardsBlock id="about" />
       {/* <TeamBlock id="team" /> */}
       <Tariffs id="tariffs" />
+      <NewsBlock id="news" />
       <Faq id="faq" />
       <AboutCompany id="company" />
-      <NewsBlock id="news" />
+
       <ReviewsBlock id="reviews" />
       <Contacts id="contacts" />
     </>
