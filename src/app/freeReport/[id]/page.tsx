@@ -3,6 +3,7 @@
 import FreeReportCard from "@/components/freeReport/freeReportCard";
 import ReportTariffs from "@/components/freeReport/reportTariffs";
 import ColorPsychology from "@/components/standartReport/сolorPsychology";
+import VkVideoEmbed from "@/components/video/vkVideoEmbed";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
@@ -347,6 +348,18 @@ const FreeReportPage: FC = () => {
             </Button>
           </div>
         </div>
+        </ScrollReveal>
+        <ScrollReveal variant="fade-up">
+          <div className="w-full flex justify-center">
+            <VkVideoEmbed
+              className="w-full max-w-[900px]"
+              oid="-239162536"
+              id="456239043"
+              title="Полный отчёт Аксиограм. Особенности и детали."
+              pageUrl="https://vkvideo.ru/video-239162536_456239043?list=3b2f73416272862051"
+              posterSrc="/images/videos/full-report-preview.jpg"
+            />
+          </div>
         </ScrollReveal>
         <div id="report-payment" className="scroll-mt-24">
           <ReportTariffs />
